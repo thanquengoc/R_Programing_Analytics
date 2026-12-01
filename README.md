@@ -1,7 +1,7 @@
 # 📘 R Programming: Exploring Data
 
 > Group project for **MIS 302 – R Programming** at Becamex Business School, Eastern International University (EIU), Quarter 1, 2025–2026.
-> Lecturer: Tran Bao Khuyen · **Group 3**
+**Group 3**
 
 A step-by-step guide to working with data in **R** and **RStudio**: from understanding data frames, to importing and cleaning data, to exploring it with visualizations and checking it for bias.
 
@@ -97,8 +97,6 @@ This keeps data exploration efficient and consistent, and tibbles fit naturally 
 
 ---
 
-## 👥 Team (Group 3)
-Pham Vu Thuy Duyen · Huynh Trung Hau · **Than Que Ngoc** · Le Chau Thanh Dat · Nguyen Thi Ngoc Ha · Le Yen Vy · Nguyen Hoang Duy · Ha Phuong · Tran Thi Thuy Trang
 
 ## 🛠️ Tools
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
